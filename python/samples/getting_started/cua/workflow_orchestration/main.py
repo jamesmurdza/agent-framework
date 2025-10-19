@@ -57,7 +57,7 @@ async def main():
         # Agent Framework manages the thread and context
         thread = automation_agent.get_new_thread()
         automation_prompt = f"Execute this plan:\n{research_response}\n\nTask: {task}"
-        automation_response = await automation_agent.run(automation_prompt, thread)
+        automation_response = await automation_agent.run(automation_prompt, thread=thread)
         logger.info("✅ Automation Result:\n%s", automation_response)
 
     # Step 3: Verification Agent (Pure Agent Framework)
